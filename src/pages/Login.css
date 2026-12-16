@@ -1,0 +1,26 @@
+.pagina-login {
+  background-color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.formulario-login {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 8px;
+  border-top: 6px solid #ea580c;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.formulario-login h1 {
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.formulario-login h2 {
+  color: #ea580c;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
